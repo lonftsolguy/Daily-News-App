@@ -1,0 +1,8 @@
+
+{
+  "name": "Executive Brief: 5-Min Daily Summary",
+  "description": "A high-level management summary of politics, technology, and finance news, designed to be read in 5 minutes and ready for WhatsApp distribution.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
